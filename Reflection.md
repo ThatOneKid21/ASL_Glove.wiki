@@ -1,1 +1,1 @@
-test
+There was a lot that was learned with this project, from general coding practices to specific embedded system design techniques that were critical to designing the project. 
