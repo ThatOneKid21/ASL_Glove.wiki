@@ -4,8 +4,6 @@
 * [Glove Construction](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove#glove-construction)
 * [Glove Arduino Setup](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove#glove-arduino-setup)
 * [Lower Arduino Setup](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove#lower-arduino-setup)
-* [Glove Arduino Code](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove#glove-arduino-code)
-* [Lower Arduino Code](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove#lower-arduino-code)
 ### [Demo](https://github.com/ThatOneKid21/ASL_Glove/wiki/Demo)
 ### [Troubleshooting](https://github.com/ThatOneKid21/ASL_Glove/wiki/Troubleshooting)
 * [Common Problems](https://github.com/ThatOneKid21/ASL_Glove/wiki/Troubleshooting#common-problems)
