@@ -1,5 +1,8 @@
 This is a guide on how to build a glove to detect American Sign Language characters using flex sensors and arduinos.
 
+![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/asl.png)
+
+
 ## Background
 American Sign Language is used for the Deaf community to communicate. We set out to develop a glove that will read a character and print it out on a LCD display.
 
