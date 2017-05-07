@@ -4,7 +4,7 @@ This is a guide on how to build a glove to detect American Sign Language charact
 
 
 ## Background
-American Sign Language is used for the Deaf community to communicate. We set out to develop a glove that will read a character and print it out on a LCD display.
+American Sign Language is used for the Deaf community to communicate. We set out to develop a glove that will read a character and print it out on a LCD display. Two arduinos were used. An Arduino Mini Pro and an Arduino Mini were utilized. The Arduino Mini Pro is on the glove and captures the data, then sends the data via serial communication to the Arduino Mini. The Mini processes the data to determine the character by comparing the values received to stored values on a SD Card. It also determines if motion was detected to assist choosing the letter. The letters 'z' and 'j' utilize motion. Once the letter is determined, the Mini prints the character to a LCD. 
 
 
 ## Purpose and Goal
