@@ -46,7 +46,7 @@ The glove arduino is constantly recording values for the position of the flex se
 ### Lower Arduino Setup
 
 ![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/Between_Boards.jpg)
-
+Connecting the boards together is the most crucial part, both the Tx->Rx & Rx->Tx as well as the interupt pin (also connected to an LED to ensure it is sending pulses. Wiring the LCD is trivial and there are default arduino guides for hooking it up. In this project we used one for the sole purpose of viewing the output letter instead of a serial monitor. The SD card reader is in large part a way to increase the scale of the project moving forward. The project will be continued this summer implementing words, and to store the vast amount of words, we need memory. The SD card reader supplies that. The button interupt will eventually be phased out but for now it is a great way of controlling input. We had to debounce it in order to ensure only one pulse was being read for packet transfer instead of multiple pulses. 
 ![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/Lower_Arduino.jpg)
 
 ## Arduino Setup
