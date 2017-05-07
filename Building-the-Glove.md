@@ -34,7 +34,9 @@
 ![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/IMG_5151.JPG)
 First, we assembled the glove. While wearing the glove, tape the end of a flex sensor to the tip of the index finger, wrapping the tape twice around to firmly secure the sensor. Repeat for the other 4 fingers. When each finger bends, it will pull the flex sensor further away from the back of the hand. In order to allow for this movement, the sensors must be secured, while also being able to slide in a linear path up and down the finger. 
 ![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/IMG_5152.JPG)
+
 We secured them by folding the tape in half to cover the sticky side, while leaving a small amount of the sticky side uncovered at the ends to secure it to the glove. Do this on once on each finger segment between knuckles and voila, you have a glove with flex sensors attached! Solder some 5-10in wires to the prongs of the flex sensors to enable them to be interfaced with the glove arduino.  
+![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/IMG_5153.JPG)
 
 ### Glove Arduino Setup
 
