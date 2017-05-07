@@ -1,16 +1,28 @@
-## What You Need (Bare minimum)
+## What You Need
 
-* 2 x Arduino Nano (or [similar](http://www.taydaelectronics.com/nano-3-0-controller-compatible-with-arduino-nano-ch340-usb-driver.html))
+* Arduino Nano (or [similar](http://www.taydaelectronics.com/nano-3-0-controller-compatible-with-arduino-nano-ch340-usb-driver.html))
+
+* [Arduino Pro Mini](https://www.amazon.com/Arduino-Pro-Mini-3-3V/dp/B00JNYXC8Q/)
 
 * [SD Card Reader](https://www.amazon.com/SunFounder-Module-Socket-Reader-Arduino/dp/B01G8BQV7A/)
 
-* [4 x 4.5in Flex Sensors](https://www.amazon.com/SPECTRA-SYMBOL-FS-L-0112-103-ST-SYMBOLFLEX-SENSOR/dp/B005T8743E/)
+* [SD Card](https://www.amazon.com/Fujifilm-SDHC-Class-Memory-Card/dp/B004NZEKCM/) formatted as FAT32
 
-* Breadboard, jumper wires, and LED for testing
+* [5 x 4.5in Flex Sensors](https://www.amazon.com/SPECTRA-SYMBOL-FS-L-0112-103-ST-SYMBOLFLEX-SENSOR/dp/B005T8743E/)
+
+* 5 x 33kΩ, 1 x 220Ω Resistors
+
+* [MPU-6050 Gyroscope/Accelerometer](http://www.taydaelectronics.com/mpu-6050-accel-gyro-board.html)
+
+* [3.3-5 Logic Level Converter](https://www.sparkfun.com/products/12009)
+
+* [LCD](http://www.taydaelectronics.com/lcd-display-16-x-2-blue-character-with-backlight.html)
+
+* Breadboard, jumper wires, push button, and LEDs for testing
 
 * PC or Mac with [Arduino IDE](https://www.arduino.cc/en/main/software) installed
 
-* 45 min - 1 hr spare time
+* 3-4 Weeks of free time
 
 * This guide!
 
