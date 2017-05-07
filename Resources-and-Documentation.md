@@ -1,1 +1,1 @@
-![Flex Sensor Datasheet](https://github.com/ThatOneKid21/ASL_Glove/blob/master/flex_sensor_datasheet.pdf)
+[Flex Sensor Datasheet](https://github.com/ThatOneKid21/ASL_Glove/blob/master/flex_sensor_datasheet.pdf)
