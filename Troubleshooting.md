@@ -1,4 +1,4 @@
-## Troubleshooting
+## Common Problems
 
 #### Motion Not Being Detected
 The glove is continuously capturing data. When the button is pressed, the glove sends its last set of collected data. To do a letter with motion, you must do the motion of the character first, then press the button to successfully capture the motion.
