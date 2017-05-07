@@ -36,22 +36,24 @@ First, we assembled the glove. While wearing the glove, tape the end of a flex s
 ![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/IMG_5152.JPG)
 
 We secured them by folding the tape in half to cover the sticky side, while leaving a small amount of the sticky side uncovered at the ends to secure it to the glove. Do this on once on each finger segment between knuckles and voila, you have a glove with flex sensors attached! Solder some 5-10in wires to the prongs of the flex sensors to enable them to be interfaced with the glove arduino.  
-![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/IMG_5153.JPG)
 
 ### Glove Arduino Setup
-
-The Arduino Pro mini 3.3V was chosen for the glove arduino both because it made it easy to interface with the 3.3V MPU-6050, but also because it would draw less power from the flex sensors, which are effectively just voltage dividers. The glove arduino is constantly recording values for the position of the flex sensors, read in as an analog voltage, as well as 3-axis acceleration and orientation data from the MPU-6050. The gyroscope and acceleration data is read in every 75 ms, and the most recent 15 values are recorded, for a total of 6 motion data vectors. The data is constantly being updated, until there is an interrupt received from the lower arduino. At that point, the arduino changes over into data sending mode. At that time, the arduino increments a counter and sends over the first packet of 15 values. It does not keep collecting data, but rather waits for further interrupts to send the remaining 6 packets of data. Once all of the data is sent, the arduino then goes into collection mode again.
+![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/Whole_System.jpg)
+The Arduino Pro mini 3.3V was chosen for the glove arduino both because it made it easy to interface with the 3.3V MPU-6050, but also because it would draw less power from the flex sensors, which are effectively just voltage dividers. 
+![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/Glove_Arduino.jpg)
+The glove arduino is constantly recording values for the position of the flex sensors, read in as an analog voltage, as well as 3-axis acceleration and orientation data from the MPU-6050. The gyroscope and acceleration data is read in every 75 ms, and the most recent 15 values are recorded, for a total of 6 motion data vectors. The data is constantly being updated, until there is an interrupt received from the lower arduino. At that point, the arduino changes over into data sending mode. At that time, the arduino increments a counter and sends over the first packet of 15 values. It does not keep collecting data, but rather waits for further interrupts to send the remaining 6 packets of data. Once all of the data is sent, the arduino then goes into collection mode again.
 
 ### Lower Arduino Setup
 
+![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/Between_Boards.jpg)
+
+![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/Lower_Arduino.jpg)
 
 ## Arduino Setup
 
 The first and most important step is to make sure that the wiring is correct. This is what tripped me up the most. Make sure the correct wires go to and from the bluetooth module and the LED is not inserted backwards.
 
-Next, download the [arduino sketch](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/blob/master/sketch_feb24a/sketch_feb24a.ino) from this repo. Make sure it is in an appropriately titled folder, else it may have problems running. 
+Next, download the [Glove Arduino Sketch](https://github.com/ThatOneKid21/ASL_Glove/blob/master/ASL_Glove_Arduino_Code/_387group_upper_rev4.ino) and the [Lower Arduino Sketch](https://github.com/ThatOneKid21/ASL_Glove/blob/master/Lower_Arduino/Lower_Arduino.ino) from this repo. Make sure they are in appropriately titled folders, else they may have problems running. 
 
-### When uploading the sketch, unplug the Rx and Tx wires from the bluetooth module before uploading the sketch
+### When uploading the sketch, unplug the Rx and Tx wires from the modules before uploading the sketch
 Not doing so will cause the upload to fail.
-
-Upload the sketch, run the python code and you should be blinking lights to your heart's content!
