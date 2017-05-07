@@ -7,6 +7,6 @@
 * [Lower Arduino Code](https://github.com/ThatOneKid21/ASL_Glove/wiki/Getting-Started#lower-arduino-code)
 ### [Troubleshooting](https://github.com/ThatOneKid21/ASL_Glove/wiki/Troubleshooting)
 * [Common Problems](https://github.com/ThatOneKid21/ASL_Glove/wiki/Troubleshooting#common-problems)
-* [Things I Ran Into](https://github.com/ThatOneKid21/ASL_Glove/wiki/Troubleshooting#problems-i-ran-into)
+* [Known Issues](https://github.com/ThatOneKid21/ASL_Glove/wiki/Troubleshooting#known-issues)
 ### [Reflection](https://github.com/ThatOneKid21/ASL_Glove/wiki/Reflection)
 ### [Resources and Docs](https://github.com/ThatOneKid21/ASL_Glove/wiki/Resources-and-Documentation)
