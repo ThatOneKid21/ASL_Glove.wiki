@@ -1,1 +1,1 @@
-Welcome to the ASL_Glove wiki!
+This is a guide on how to build a glove to detect American Sign Language characters using flex sensors and arduinos.
