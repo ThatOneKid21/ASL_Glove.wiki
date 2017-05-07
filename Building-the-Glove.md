@@ -39,8 +39,10 @@ We secured them by folding the tape in half to cover the sticky side, while leav
 
 ### Glove Arduino Setup
 ![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/Whole_System.jpg)
+
 The Arduino Pro mini 3.3V was chosen for the glove arduino both because it made it easy to interface with the 3.3V MPU-6050, but also because it would draw less power from the flex sensors, which are effectively just voltage dividers. 
 ![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/Glove_Arduino.jpg)
+
 The glove arduino is constantly recording values for the position of the flex sensors, read in as an analog voltage, as well as 3-axis acceleration and orientation data from the MPU-6050. The gyroscope and acceleration data is read in every 75 ms, and the most recent 15 values are recorded, for a total of 6 motion data vectors. The data is constantly being updated, until there is an interrupt received from the lower arduino. At that point, the arduino changes over into data sending mode. At that time, the arduino increments a counter and sends over the first packet of 15 values. It does not keep collecting data, but rather waits for further interrupts to send the remaining 6 packets of data. Once all of the data is sent, the arduino then goes into collection mode again.
 
 ### Lower Arduino Setup
