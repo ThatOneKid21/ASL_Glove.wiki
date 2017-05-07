@@ -1,5 +1,5 @@
 ### [Home](https://github.com/ThatOneKid21/ASL_Glove/wiki)
-### [Getting Started](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove)
+### [Building the Glove](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove)
 * [What You Need](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove#what-you-need)
 * [Glove Construction](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove#glove-construction)
 * [Glove Arduino Setup](https://github.com/ThatOneKid21/ASL_Glove/wiki/Building-the-Glove#glove-arduino-setup)
