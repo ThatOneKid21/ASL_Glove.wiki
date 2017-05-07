@@ -1,1 +1,11 @@
- 
+### [Home](https://github.com/ThatOneKid21/ASL_Glove/wiki)
+### [Getting Started](https://github.com/ThatOneKid21/ASL_Glove/wiki/Getting-Started)
+* [Circuit Setup](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Getting-Started#circuit-setup)
+* [Raspberry Pi Setup](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Getting-Started#raspberry-pi-setup)
+* [Arduino Setup](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Getting-Started#arduino-setup)
+### [Extra Curriculars](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Extra-Curriculars)
+### [Troubleshooting](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Troubleshooting)
+* [Common Problems](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Troubleshooting#common-problems)
+* [Things I Ran Into](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Troubleshooting#problems-i-ran-into)
+### [Reflection](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Reflection)
+### [Resources and Docs](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Resources-and-Documentation)
