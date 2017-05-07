@@ -18,6 +18,8 @@
 
 * [LCD](http://www.taydaelectronics.com/lcd-display-16-x-2-blue-character-with-backlight.html)
 
+* Glove and Tape
+
 * Breadboard, jumper wires, push button, and LEDs for testing
 
 * PC or Mac with [Arduino IDE](https://www.arduino.cc/en/main/software) installed
@@ -27,9 +29,11 @@
 * This guide!
 
 
-## Circuit Setup
+## Glove Construction
 
-The first thing we need to do is set up a circuit for the Arduino to run. Starting with an end goal in mind is usually a good idea. This is the simple circuit we are going to build with the end goal of blinking an LED a certain number of times. 
+INSERT PIC HERE
+
+First, we assembled the glove. While wearing the glove, tape the end of a flex sensor to the tip of the index finger, wrapping the tape twice around to firmly secure the sensor. Repeat for the other 4 fingers. When each finger bends, it will pull the flex sensor further away from the back of the hand. In order to allow for this movement, the sensors must be secured, while also being able to slide in a linear path up and down the finger. We secured them by folding the tape in half to cover the sticky side, while leaving a small amount of the sticky side uncovered at the ends to secure it to the glove. Do this on once on each finger segment between knuckles and voila, you have a glove with flex sensors attached! Solder some 5-10in wires to the prongs of the flex sensors to enable them to be interfaced with the glove arduino.  
 
 The first step in this process is to seat the Bluetooth module to the board. 
 ![](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/blob/master/Step_1.png)
