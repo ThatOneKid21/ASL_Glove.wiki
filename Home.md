@@ -1,4 +1,4 @@
-## Welcome
+
 This is a guide on how to build a glove to detect American Sign Language characters using flex sensors and arduinos.
 
 ![](https://github.com/ThatOneKid21/ASL_Glove/blob/master/asl_glove.JPG)
